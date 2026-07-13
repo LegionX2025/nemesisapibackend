@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "nemesisapibackend",
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "nemesis_db",
+			"database_id": "992368c1-dcde-41e1-8f8c-3330eab4f117"
+		}
+	]
+}
